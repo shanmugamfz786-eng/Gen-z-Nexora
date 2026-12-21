@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  --brand-ink: #111116;
+  --brand-black: #08080D;
+  --brand-violet: #4935E8;
+  --brand-blue: #315BFF;
+  --brand-lavender: #8B7BFF;
+  --brand-white: #FFFFFF;
+  --brand-surface: #F5F5FA;
+  --brand-border: #E6E6EF;
+  --brand-muted: #686875;
+}
+
+body {
+  background-color: var(--brand-surface);
+  color: var(--brand-ink);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
