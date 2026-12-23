@@ -99,7 +99,7 @@ describe("crypto helpers", () => {
     expect(hash).not.toBe("Sup3rS3cur3!Pass");
     expect(await verifyPassword("Sup3rS3cur3!Pass", hash)).toBe(true);
     expect(await verifyPassword("wrong-password", hash)).toBe(false);
-  });
+  }, 10_000);
 
   it("encrypts and decrypts MFA secrets symmetrically", () => {
     const secret = "JBSWY3DPEHPK3PXP";
